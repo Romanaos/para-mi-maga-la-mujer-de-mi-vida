@@ -1,0 +1,90 @@
+body {
+  font-family: Arial, sans-serif;
+  background: linear-gradient(135deg, #ff9a9e, #fad0c4);
+  text-align: center;
+  margin: 0;
+  padding: 0;
+}
+
+.pantalla {
+  display: none;
+  min-height: 100vh;
+  padding: 40px;
+}
+
+.pantalla.activa {
+  display: block;
+}
+
+h1, h2 {
+  color: #fff;
+}
+
+p {
+  color: #fff;
+  font-size: 18px;
+}
+
+button {
+  background-color: #fff;
+  border: none;
+  padding: 12px 20px;
+  border-radius: 20px;
+  font-size: 16px;
+  cursor: pointer;
+  margin-top: 20px;
+}
+
+button:hover {
+  background-color: #ffe6ea;
+}
+.pantalla {
+  opacity: 0;
+  transform: translateY(20px);
+  transition: opacity 0.8s ease, transform 0.8s ease;
+}
+
+.pantalla.activa {
+  opacity: 1;
+  transform: translateY(0);
+}
+.carta {
+  background: #ece6e6;
+  color: #333;
+  padding: 20px;
+  border-radius: 15px;
+  max-width: 300px;
+  margin: 20px auto;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+  font-style: italic;
+}
+.carta .abierta {
+  display: none;
+}
+
+.carta.abierta .abierta {
+  display: block;
+}
+
+.carta.abierta .cerrada {
+  display: none;
+}
+/* === PRUEBA DE TRANSICIÓN === */
+.pantalla {
+  opacity: 0;
+  transition: opacity 1s ease;
+}
+
+.pantalla.activa {
+  opacity: 1;
+}
+
+.foto {
+  width: 220px;       
+  max-width: 90%;
+  border-radius: 15px;
+  margin: 15px auto;
+  display: block;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+}
+
